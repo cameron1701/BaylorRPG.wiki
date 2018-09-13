@@ -1,4 +1,6 @@
 1)User attacks an enemy  
 2)User battles an enemy  
 3)User travels on the map  
-4)User launches the game  
+4)Player launches a new game  
+5)Player loads a saved game  
+6)Player opens skills/inventory menu
