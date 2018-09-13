@@ -5,3 +5,9 @@
 * Meeting actions: Topic chosen as a text-based RPG with an interim theme based on life as a Baylor student.
   Team leader chosen as Cameron. Github repository created with all team members added. Weekly team meeting time
   chosen as immediately after Java lab on Thursdays. 
+
+* Date: 9/13/2018  
+* Members in attendance: All  
+* Time: 4:25pm - 4:46pm
+* Meeting actions: Discussed individual progress on Use Cases for Iteration 1. Discussed additional meeting times for 
+  this weekend. Discussed website and presentation specifics.
