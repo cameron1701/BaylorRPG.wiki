@@ -1,4 +1,4 @@
-# *****Meeting notes*****
+# *****Meeting notes*****  
 * Date: 9/9/2018
 * Members in attendance: All
 * Time: 1:00pm-3:00pm
