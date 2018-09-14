@@ -4,4 +4,6 @@
 4)Player launches a new game  
 5)Player loads a saved game  
 6)Player launches skills/inventory menu  
-7)Player saves game
+7)Player saves game  
+8)Player deletes game
+
