@@ -5,8 +5,8 @@ Indicate if the Use Case has been written.
 4)Player launches a new game  
 5)Player loads a saved game  
 6)Player launches skills/inventory menu  
-7)Player saves game - Written
-8)Player deletes game - Written
-9)Player adds item to inventory - Written
+7)Player saves game - Written  
+8)Player deletes game - Written  
+9)Player adds item to inventory - Written  
 10)Player enters player data
 
