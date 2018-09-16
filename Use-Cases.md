@@ -8,7 +8,7 @@ Indicate if the Use Case has been written.
 7)Player saves game - Written  
 8)Player deletes game - Written  
 9)Player adds item to inventory - Written  
-#)Player enters player data
-#)Player gains points
-#)Player loses points
-#)Player loses a life
+10)Player enters player data
+11)Player gains points
+12)Player loses points
+13)Player loses a life
