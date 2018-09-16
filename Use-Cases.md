@@ -10,5 +10,7 @@ Indicate if the Use Case has been written.
 9)Player adds item to inventory - Written  
 10)Player enters player data
 11)Player gains points
+
 12)Player loses points
+
 13)Player loses a life
