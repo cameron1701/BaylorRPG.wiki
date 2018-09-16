@@ -12,5 +12,4 @@ Indicate if the Use Case has been written.
 11)Player gains points
 
 12)Player loses points
-
 13)Player loses a life
