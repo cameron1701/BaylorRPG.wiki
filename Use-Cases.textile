@@ -12,3 +12,6 @@ Indicate if the Use Case has been written.
 11)Player gains points
 12)Player loses points-Written 
 13)Player loses a life
+14)Player uses item from inventory
+15)Player gains a life
+16)Player pauses game
