@@ -2,8 +2,8 @@ Indicate if the Use Case has been written.
 1)User attacks an enemy  
 2)User battles an enemy  
 3)User travels on the map  
-4)Player launches a new game  
-5)Player loads a saved game  
+4)Player launches a new game - Written (fully dressed) 
+5)Player loads a saved game - Written (casual)
 6)Player launches skills/inventory menu  
 7)Player saves game - Written  
 8)Player deletes game - Written  
