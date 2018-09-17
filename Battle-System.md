@@ -33,4 +33,5 @@ Technology and Tech Variations List:
  -Keyboard for input of commands by player   
 Frequency of Occurrence:   
  -Frequent, as the player will battle often for experience. 
+  
 Open Issues: 
