@@ -15,3 +15,4 @@ Indicate if the Use Case has been written.
 14)Player uses item from inventory
 15)Player gains a life
 16)Player pauses game
+17)Player completes a level
