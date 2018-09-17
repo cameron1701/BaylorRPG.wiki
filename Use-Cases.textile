@@ -16,3 +16,5 @@ Indicate if the Use Case has been written.
 15)Player gains a life
 16)Player pauses game
 17)Player completes a level
+18)Player logs in/out of account
+19)Anonymous User registers
