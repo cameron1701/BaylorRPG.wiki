@@ -11,7 +11,7 @@ Indicate if the Use Case has been written.
 10)Player enters player data - Casual (Mark)  
 11)Player gains points-Written/Fully Dressed(Zee)
 12)Player loses points-Written/Fully Dressed(Zee)
-13)Player loses a life-Witten/Fully Dressed(Zee
+13)Player loses a life-Written/Fully Dressed(Zee
 14)Player uses item from inventory
 15)Player gains a life
 16)Player pauses game
