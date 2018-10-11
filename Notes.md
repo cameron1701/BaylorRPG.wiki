@@ -17,7 +17,7 @@
 * Time: 1:00pm - 2:00pm
 * Meeting actions: Discussed next steps on developing game. Created the story for the game. Discussed what classes needed to be implemented first and who should implement what.
 
-* Date: 9/30/2018  
-* Members in attendance: Cameron, Matt, Mark, and Arantxa
+* Date: 10/11/2018  
+* Members in attendance: All
 * Time: 4:00pm - 4:10pm
 * Meeting actions: Keep track on progress of team members'.
