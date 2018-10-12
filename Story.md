@@ -21,3 +21,5 @@ List of priorities to help move story along
 Health in Grade Letters, then healing items can be more pun based in bumping grade
 
 Final boss Livingstone for degree (make sure you are ready to face outside world)
+
+The player starts off talking with their advisor, confirming application correctness. After the player selects their gender and name, the advisor gives them their schedule (no system to pick classes). Start going to classes and encountering assignments, if the player goes into the classes you will have a quiz/test "boss", and after 2 quizzes and a test in each class, the player moves on to the next semester with a newer schedule. As the player goes through the 4 years, each year having 2 semesters, they will level up and get better (maybe have enemy scaling, but it would be fun to destroy everything in senior year). At the end of the four years, they will attend the grad ceremony and battle Livingstone for their degree to prove their readiness.
