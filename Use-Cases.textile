@@ -14,3 +14,4 @@
 14) Player completes a stage
 15) Player gains a level
 16) Player dies
+17) Player stats increase
