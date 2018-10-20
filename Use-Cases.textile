@@ -14,3 +14,4 @@ Indicate if the Use Case has been written.
 13) Player pauses game
 14) Player completes a level
 15) Player wins a battle
+16) Player loads game
