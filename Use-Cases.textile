@@ -1,4 +1,3 @@
-Indicate if the Use Case has been written.  
 1) Player attacks an enemy  
 2) Player battles an enemy  
 3) Player travels on the map  
@@ -14,4 +13,4 @@ Indicate if the Use Case has been written.
 13) Player pauses game
 14) Player completes a level
 15) Player wins a battle
-16) Player loads game
+-16) Player loads game
