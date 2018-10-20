@@ -9,8 +9,8 @@
 9) Player adds item to inventory - Fully Dressed (Mark)  
 10) Player enters player data - Casual (Mark)  
 11) Player uses item from inventory
-12) Player gains a life
+12) Player enters random encounter
 13) Player pauses game
-14) Player completes a level
-15) Player wins a battle
--16) Player loads game
+14) Player completes a stage
+15) Player gains a level
+16) Player dies
