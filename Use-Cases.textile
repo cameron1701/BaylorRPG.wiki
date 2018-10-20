@@ -9,10 +9,7 @@ Indicate if the Use Case has been written.
 8)Player deletes game - Fully Dressed (Mark)  
 9)Player adds item to inventory - Fully Dressed (Mark)  
 10)Player enters player data - Casual (Mark)  
-11)Player gains points-Written/Fully Dressed(Zee)
-12)Player loses points-Written/Fully Dressed(Zee)
-13)Player loses a life-Written/Fully Dressed(Zee
-14)Player uses item from inventory
-15)Player gains a life
-16)Player pauses game
-17)Player completes a level
+11)Player uses item from inventory
+12)Player gains a life
+13)Player pauses game
+14)Player completes a level
