@@ -1,5 +1,5 @@
-Name: ​User  
-Battle Scope:​ user goal   
+Name: ​Player Battle 
+Scope:​ user goal   
 Primary Actor: ​Player   
 Stakeholders and Interests:  
  -Player: Would like a quick battle, easy to navigate menus that display simple   information effectively.  Preconditions:  
